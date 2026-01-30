@@ -18,6 +18,16 @@ const routes = [
         path: '/contact',
         name: 'contact',
         component: Contact
+    },
+    {
+        path: '/services',
+        name: 'services',
+        component: () => import('../pages/ServicesManager.vue')
+    },
+    {
+        path: '/service/:slug',
+        name: 'service.detail',
+        component: () => import('../pages/ServiceDetail.vue')
     }
 ];
 

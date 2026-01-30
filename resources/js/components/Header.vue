@@ -8,6 +8,7 @@
                 <router-link :to="{ name: 'home' }" class="text-gray-500 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Home</router-link>
                 <router-link :to="{ name: 'about' }" class="text-gray-500 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">About</router-link>
                 <router-link :to="{ name: 'contact' }" class="text-gray-500 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Contact</router-link>
+                <router-link :to="{ name: 'services' }" class="text-gray-500 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Manage Services</router-link>
             </nav>
         </div>
     </header>
