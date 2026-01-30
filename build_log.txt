@@ -1,0 +1,29 @@
+
+> build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 105 modules transformed.
+[31m✗[39m Build failed in 1.64s
+[31merror during build:
+[31mresources/js/app.js (3:9): "createHead" is not exported by "node_modules/@unhead/vue/dist/index.mjs", imported by "resources/js/app.js".[31m
+file: [36mE:/Work/htdocs/OBM/Laravel + VueJS/resources/js/app.js:3:9[31m
+[33m
+1: import './bootstrap';
+2: import { createApp } from 'vue';
+3: import { createHead } from '@unhead/vue';
+            ^
+4: import router from './router';
+5: import App from './App.vue';
+[31m
+    at getRollupError (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/parseAst.js:402:41)
+    at error (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/parseAst.js:398:42)
+    at Module.error (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:17037:16)
+    at Module.traceVariable (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:17449:29)
+    at ModuleScope.findVariable (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:15067:39)
+    at Identifier.bind (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:5447:40)
+    at CallExpression.bind (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at CallExpression.bind (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:12179:15)
+    at VariableDeclarator.bind (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+    at VariableDeclaration.bind (file:///E:/Work/htdocs/OBM/Laravel%20+%20VueJS/node_modules/rollup/dist/es/shared/node-entry.js:2825:28)[39m
